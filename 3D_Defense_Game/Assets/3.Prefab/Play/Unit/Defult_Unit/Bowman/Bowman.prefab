@@ -893,6 +893,9 @@ GameObject:
   - component: {fileID: 6053179688648392415}
   - component: {fileID: 4937975338005853117}
   - component: {fileID: 4544129576516160736}
+  - component: {fileID: -2616860841537212289}
+  - component: {fileID: 4172584622612844535}
+  - component: {fileID: -3413901552456865445}
   m_Layer: 7
   m_Name: Bowman
   m_TagString: Untagged
@@ -951,22 +954,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2ff3fce6bcb643940a1117b29125546f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Bowman
-  PlayerMat: {fileID: 2100000, guid: 1079c212311c50844a57cecf5baa3f96, type: 2}
-  EnemyMat: {fileID: 2100000, guid: eed49d709d4c71c4090b848b0adbf4fa, type: 2}
   bodyRenderer: {fileID: 7269482488110032161}
-  currentHp: 0
-  MaxHp: 0
-  currentMp: 0
-  currentAttack: 0
-  currentDefense: 0
-  currentAttackSpeed: 0
-  currentMoveSpeed: 0
+  playerMat: {fileID: 2100000, guid: 1079c212311c50844a57cecf5baa3f96, type: 2}
+  enemyMat: {fileID: 2100000, guid: eed49d709d4c71c4090b848b0adbf4fa, type: 2}
   animator: {fileID: 6454909317066168173}
-  detectRange: 0
-  attackRange: 0
-  currentState: 0
   objectiveTransform: {fileID: 0}
-  finalDir: {x: 0, y: 0, z: 0}
+  exp: 25
   arrowInHand: {fileID: 2453995244726552344}
 --- !u!65 &4937975338005853117
 BoxCollider:
@@ -1016,6 +1009,45 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!114 &-2616860841537212289
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3348912624422607663}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6e3e7a8b7cea4554aa77a0f102be2137, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UnitCombat
+  rotateSpeed: 15
+--- !u!114 &4172584622612844535
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3348912624422607663}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a0d248b1bf0070446ad29420b6eda99e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UnitMover
+  searchInterval: 0.3
+  rotateSpeed: 15
+--- !u!114 &-3413901552456865445
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3348912624422607663}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4174d1a8c7dd7954ebd6d57f969616dd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UnitStats
 --- !u!1 &3464781672634457396
 GameObject:
   m_ObjectHideFlags: 0

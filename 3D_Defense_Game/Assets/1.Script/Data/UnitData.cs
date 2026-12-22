@@ -42,4 +42,10 @@ public class UnitData : ScriptableObject
     public float moveSpeed; // 이동속도
     public float detectRange; // 감지범위
     public float attackRange; // 공격범위
+
+
+    [Header("부과 설정")]
+    public int Exp;
+    public float atk_rotateSpeed;
+    public float move_rotateSpeed;
 }

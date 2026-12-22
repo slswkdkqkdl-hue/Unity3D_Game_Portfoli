@@ -1374,6 +1374,9 @@ GameObject:
   - component: {fileID: 4925561354691569861}
   - component: {fileID: 5385281652847323165}
   - component: {fileID: -6799219641192803588}
+  - component: {fileID: 46536903224940365}
+  - component: {fileID: 2465711492312106304}
+  - component: {fileID: 6869324440628419869}
   m_Layer: 7
   m_Name: SwordsMan
   m_TagString: Untagged
@@ -1432,22 +1435,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6b7643aa338d2034eb0e15a2f377010a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SwordsMan
-  PlayerMat: {fileID: 2100000, guid: 1079c212311c50844a57cecf5baa3f96, type: 2}
-  EnemyMat: {fileID: 2100000, guid: eed49d709d4c71c4090b848b0adbf4fa, type: 2}
   bodyRenderer: {fileID: 2076011147770924925}
-  currentHp: 0
-  MaxHp: 0
-  currentMp: 0
-  currentAttack: 0
-  currentDefense: 0
-  currentAttackSpeed: 0
-  currentMoveSpeed: 0
+  playerMat: {fileID: 2100000, guid: 1079c212311c50844a57cecf5baa3f96, type: 2}
+  enemyMat: {fileID: 2100000, guid: eed49d709d4c71c4090b848b0adbf4fa, type: 2}
   animator: {fileID: 2495877663153966033}
-  detectRange: 5
-  attackRange: 1
-  currentState: 0
   objectiveTransform: {fileID: 0}
-  finalDir: {x: 0, y: 0, z: 0}
+  exp: 25
 --- !u!65 &5385281652847323165
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -1496,6 +1489,45 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!114 &46536903224940365
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6921180231602031038}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6e3e7a8b7cea4554aa77a0f102be2137, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UnitCombat
+  rotateSpeed: 15
+--- !u!114 &2465711492312106304
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6921180231602031038}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a0d248b1bf0070446ad29420b6eda99e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UnitMover
+  searchInterval: 0.3
+  rotateSpeed: 15
+--- !u!114 &6869324440628419869
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6921180231602031038}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4174d1a8c7dd7954ebd6d57f969616dd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UnitStats
 --- !u!1 &6965193287466475026
 GameObject:
   m_ObjectHideFlags: 0

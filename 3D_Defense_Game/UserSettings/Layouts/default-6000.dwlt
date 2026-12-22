@@ -220,8 +220,8 @@ MonoBehaviour:
     y: 0
     width: 417
     height: 768
-  m_MinSize: {x: 200, y: 200}
-  m_MaxSize: {x: 4000, y: 4000}
+  m_MinSize: {x: 202, y: 226}
+  m_MaxSize: {x: 4002, y: 4026}
   m_ActualView: {fileID: 18}
   m_Panes:
   - {fileID: 18}
@@ -352,8 +352,8 @@ MonoBehaviour:
     m_TextWithWhitespace: "UnityEditor.MainToolbarWindow\u200B"
   m_Pos:
     serializedVersion: 2
-    x: 1
-    y: 51
+    x: 0
+    y: 0
     width: 2558
     height: 36
   m_SerializedDataModeController:
@@ -1637,8 +1637,8 @@ MonoBehaviour:
     m_TextWithWhitespace: "Game\u200B"
   m_Pos:
     serializedVersion: 2
-    x: 1
-    y: 87
+    x: 0
+    y: 24
     width: 1650
     height: 742
   m_SerializedDataModeController:
@@ -1741,7 +1741,7 @@ MonoBehaviour:
   m_Pos:
     serializedVersion: 2
     x: 1652
-    y: 87
+    y: 24
     width: 415
     height: 742
   m_SerializedDataModeController:
@@ -1811,8 +1811,8 @@ MonoBehaviour:
     m_TextWithWhitespace: "Project\u200B"
   m_Pos:
     serializedVersion: 2
-    x: 1
-    y: 855
+    x: 0
+    y: 24
     width: 1529
     height: 498
   m_SerializedDataModeController:
@@ -1908,7 +1908,6 @@ MonoBehaviour:
     - m_Data: 67150
     - m_Data: 67152
     - m_Data: 67154
-    - m_Data: 1000000000
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -1986,7 +1985,6 @@ MonoBehaviour:
     - m_Data: 67150
     - m_Data: 67152
     - m_Data: 67154
-    - m_Data: 67156
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -2139,7 +2137,7 @@ MonoBehaviour:
   m_Pos:
     serializedVersion: 2
     x: 1531
-    y: 855
+    y: 24
     width: 536
     height: 498
   m_SerializedDataModeController:
@@ -2177,7 +2175,7 @@ MonoBehaviour:
   m_Pos:
     serializedVersion: 2
     x: 2069
-    y: 87
+    y: 24
     width: 489
     height: 1266
   m_SerializedDataModeController:

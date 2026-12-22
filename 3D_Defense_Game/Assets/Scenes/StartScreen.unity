@@ -2010,16 +2010,17 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameManager
   currentSessionData:
-    clearid: 
-    heroes: []
-    units: []
-    items: []
     domainData:
       domainType: 0
       domain_emblem: {fileID: 0}
       domainTier: 0
       upgradedata: []
       Np: 0
+    clearid: 
+    PlayTime: 0
+    heroes: []
+    units: []
+    items: []
 --- !u!1 &760532792
 GameObject:
   m_ObjectHideFlags: 0
