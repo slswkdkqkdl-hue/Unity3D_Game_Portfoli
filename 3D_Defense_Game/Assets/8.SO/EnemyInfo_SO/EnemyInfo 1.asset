@@ -41,8 +41,8 @@ MonoBehaviour:
   - unitId: 101
     spawnWeight: 1
   Enemy_Hero: 
-  initialSpawnDelay: 0
-  spawnInterval: 2
+  initialSpawnDelay: 5
+  spawnInterval: 15
   maxUnitsPerSpawn: 2
   reinforcementHpPercent: 50
   reinforcementCount: 5

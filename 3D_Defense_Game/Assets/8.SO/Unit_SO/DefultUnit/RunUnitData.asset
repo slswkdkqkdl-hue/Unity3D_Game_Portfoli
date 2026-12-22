@@ -28,7 +28,7 @@ MonoBehaviour:
   attackSpeed: 1
   moveSpeed: 1.2
   detectRange: 10
-  attackRange: 1.5
+  attackRange: 2
   Exp: 25
   atk_rotateSpeed: 8
   move_rotateSpeed: 8

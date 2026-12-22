@@ -42,7 +42,7 @@ MonoBehaviour:
     spawnWeight: 1
   Enemy_Hero: 63000000
   initialSpawnDelay: 5
-  spawnInterval: 10
+  spawnInterval: 15
   maxUnitsPerSpawn: 2
   reinforcementHpPercent: 80
   reinforcementCount: 10
