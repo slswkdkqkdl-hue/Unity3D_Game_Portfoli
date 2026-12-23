@@ -11562,7 +11562,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 1238237573, guid: a6672348423301049aee894b663c1683, type: 3}
+  m_Sprite: {fileID: 1212796103, guid: d45be5cd1e1102f4c85380f1d8727dc5, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -11650,6 +11650,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TeamSlot
   hero_name: {fileID: 1946249327}
   hero_image: {fileID: 757082667}
+  normal_image: {fileID: 1212796103, guid: d45be5cd1e1102f4c85380f1d8727dc5, type: 3}
   currentData:
     heroData: {fileID: 0}
     level: 0
@@ -25575,6 +25576,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TeamSlot
   hero_name: {fileID: 181714545}
   hero_image: {fileID: 1553075497}
+  normal_image: {fileID: 1212796103, guid: d45be5cd1e1102f4c85380f1d8727dc5, type: 3}
   currentData:
     heroData: {fileID: 0}
     level: 0
@@ -25661,7 +25663,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 1238237573, guid: a6672348423301049aee894b663c1683, type: 3}
+  m_Sprite: {fileID: 1212796103, guid: d45be5cd1e1102f4c85380f1d8727dc5, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -27339,6 +27341,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TeamSlot
   hero_name: {fileID: 2008162317}
   hero_image: {fileID: 1688235684}
+  normal_image: {fileID: 1212796103, guid: d45be5cd1e1102f4c85380f1d8727dc5, type: 3}
   currentData:
     heroData: {fileID: 0}
     level: 0
@@ -27425,7 +27428,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 1238237573, guid: a6672348423301049aee894b663c1683, type: 3}
+  m_Sprite: {fileID: 1212796103, guid: d45be5cd1e1102f4c85380f1d8727dc5, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
