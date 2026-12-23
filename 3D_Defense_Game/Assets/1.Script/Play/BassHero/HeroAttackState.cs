@@ -5,7 +5,6 @@ public class HeroAttackState : IState
     private HeroBase hero;
     private ICombatEntity targetUnit; 
     private float attackCooldown = 0f;
-
     public HeroAttackState(HeroBase hero)
     {
         this.hero = hero;

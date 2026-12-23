@@ -6,7 +6,6 @@ public class HeroMoveState : IState
     private Vector3 targetPosition;
     private ICombatEntity targetUnit; // 추격할 적 타겟 (null이면 일반 지면 이동)
     private bool isPursuing = false;  // 적 추격 중인지 여부
-
     public HeroMoveState(HeroBase hero)
     {
         this.hero = hero;
@@ -35,7 +34,6 @@ public class HeroMoveState : IState
             hero.Animator.SetFloat("Speed", 1f); // 뛰는 애니메이션
         }
     }
-
     public void Update()
     {
         Vector3 destPos = targetPosition;

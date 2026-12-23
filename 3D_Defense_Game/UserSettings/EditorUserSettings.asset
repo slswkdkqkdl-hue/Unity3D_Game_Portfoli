@@ -33,13 +33,13 @@ EditorUserSettings:
       value: 5109515207500a0a5a59597a40775a444f154b2e29707762792a4b6be0e26c6b
       flags: 0
     RecentlyUsedSceneGuid-7:
-      value: 555505525453595d090f082014710f4441151b7a2e7c24687e2b4530e4e2376f
-      flags: 0
-    RecentlyUsedSceneGuid-8:
       value: 52520d0755535a080b5f5f76417a0b4445161a7a2e797565787c4b30e1b1633c
       flags: 0
-    RecentlyUsedSceneGuid-9:
+    RecentlyUsedSceneGuid-8:
       value: 07025704525058095b0c0d7749215a44134f1d737b2e74672f2a4564e1e16c6e
+      flags: 0
+    RecentlyUsedSceneGuid-9:
+      value: 555505525453595d090f082014710f4441151b7a2e7c24687e2b4530e4e2376f
       flags: 0
     UnityEditor.ShaderGraph.Blackboard:
       value: 18135939215a0a5004000b0e15254b524c030a3f2964643d120d1230e9e93a3fd6e826abbd2e2d293c4ead313b08042de6030a0afa240c0d020be94c4ba75e435d8715fa32c70d15d11612dacc11fee5d3c5d1fe9ab1bf968e93e2ffcbc3e7e2f0b3ffe0e8b0be9af8ffaeffff8e85dd8390e3949c8899daa7

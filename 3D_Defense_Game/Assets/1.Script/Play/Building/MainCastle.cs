@@ -82,6 +82,14 @@ public class MainCastle : Building, IDamageable
         // 위치와 출구의 원래 회전값을 세트로 반환
         return (spawnPos, point.rotation);
     }
+    // 영웅 소환은 무조건 입구 에서 스폰
+    public (Vector3 position, Quaternion rotation) GetHeroPoint()
+    {
+        Transform point = ExitPoint[1];
+        Vector3 pos = point.position;
+        return (pos,point.rotation);
+    }
+
     /// <summary>
     /// 유닛의 현재 위치를 받아, 성의 AttackPoint 중 가장 가까운 포인트를 반환합니다.
     /// </summary>

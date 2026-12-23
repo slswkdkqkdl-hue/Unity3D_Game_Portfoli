@@ -35,6 +35,8 @@ public class HeroBase : MonoBehaviour, ICombatEntity, IDamageable
     [SerializeField] private float battleExp;
     public float BattleExp => battleExp;
 
+    public bool IsAttacking { get; private set; }
+
     protected virtual void Awake()
     {
         IdleState = new HeroIdleState(this);
@@ -52,6 +54,7 @@ public class HeroBase : MonoBehaviour, ICombatEntity, IDamageable
             BattlefieldManager.I.RegisterUnit(this, currentTeam);
         }
         ChangeState(IdleState);
+        IsAttacking= false; // 공격상태초기화
     }
     /// <summary>
     /// 비활성화 될때마다 배틀필드 해제 + 현재 선택중인 영웅 해제 
@@ -112,7 +115,7 @@ public class HeroBase : MonoBehaviour, ICombatEntity, IDamageable
 
 
     /// <summary>
-    /// 캐릭터 생성시 팀에 따른 위치 선정
+    /// 캐릭터 생성시 팀에 따른 공격 포인트 설정 
     /// </summary>
     public Transform GetClosestEnemyCastlePoint(Vector3 pos, float range, Team team)
     {
@@ -144,9 +147,20 @@ public class HeroBase : MonoBehaviour, ICombatEntity, IDamageable
 
     // 이동명령시
     public void MoveTo(Vector3 destination)
-    {
+    {   
+        if(IsAttacking) return;
         MoveState.SetTargetPosition(destination);
         ChangeState(MoveState);
+    }
+    // 애니메이션 이벤트 공격시작 프레임
+    public void StartOnAttack()
+    {
+        IsAttacking = true;
+    }
+    // 애니메이션 이벤트 공격 끝나는 프레임 
+    public void EndOnAttack()
+    {
+        IsAttacking = false;
     }
     /// <summary>
     /// 애니메이션 이벤트에서 호출하는 공격 타격 함수 추후에 늘어나지만일딴 먼저

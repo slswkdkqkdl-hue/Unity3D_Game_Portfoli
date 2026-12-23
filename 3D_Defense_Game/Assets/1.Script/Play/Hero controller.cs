@@ -75,7 +75,7 @@ public class Herocontroller : MonoBehaviour
                 // 성 위치 재배치
                 if (PlayerCastle != null)
                 {
-                    var spawnData = PlayerCastle.GetRandomSpawnData();
+                    var spawnData = PlayerCastle.GetHeroPoint();
                     heroObj.transform.position = spawnData.position;
                     heroObj.transform.rotation = spawnData.rotation;
                 }
