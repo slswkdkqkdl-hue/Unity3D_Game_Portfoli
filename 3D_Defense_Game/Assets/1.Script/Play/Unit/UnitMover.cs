@@ -45,17 +45,12 @@ public class UnitMover : MonoBehaviour
     }
 
     // 기본 목표(성 등)로 전진하며 주기적으로 적을 탐색해 교전 추적으로 전환
-    public void TickMoveToObjective()
+    public void TickMoveToObjective() // 업데이트에서 계쏙실행댐 
     {
         if (SearchTick() && owner.TargetTransform != owner.ObjectiveTransform)
         {
             owner.ChangeState(UnitBase.UnitState.ChaseTarget);
             return;
-        }
-
-        if (!IsValidTarget(owner.ObjectiveTransform))
-        {
-            owner.RefreshObjective();
         }
 
         if (!IsValidTarget(owner.ObjectiveTransform))
@@ -96,8 +91,6 @@ public class UnitMover : MonoBehaviour
     // 현재 타겟을 잃거나 벗어나면 1) 주변 적 재탐색, 2) 없으면 성 공격 포인트 갱신 후 복귀
     private void FallbackToEnemyOrObjective()
     {
-        searchTimer = 0f;
-
         // 주변에 적이 있으면
         if (TryAcquireNearbyEnemy() && owner.TargetTransform != owner.ObjectiveTransform)
         {

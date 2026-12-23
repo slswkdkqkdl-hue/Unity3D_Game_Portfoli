@@ -91,11 +91,11 @@ public class UnitBase : MonoBehaviour, IDamageable, ICombatEntity
                     ChangeState(UnitState.MoveToObjective);
                 break;
 
-            case UnitState.MoveToObjective:
+            case UnitState.MoveToObjective: // 성으로 이동
                 mover.TickMoveToObjective();
                 break;
 
-            case UnitState.ChaseTarget:
+            case UnitState.ChaseTarget: // 적 추격
                 mover.TickChaseTarget();
                 break;
 
@@ -138,7 +138,6 @@ public class UnitBase : MonoBehaviour, IDamageable, ICombatEntity
     public virtual void Die(ICombatEntity attacker)
     {
         if (!stats.MarkDead()) return;
-
         ChangeState(UnitState.Die);
 
         if (attacker is HeroBase hero && hero.team == Team.Ally)

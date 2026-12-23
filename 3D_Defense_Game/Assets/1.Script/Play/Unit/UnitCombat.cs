@@ -9,23 +9,37 @@ public class UnitCombat : MonoBehaviour
     private UnitStats stats;
     private Animator animator;
     private float attackCooldown; // 0 이하면 공격 가능 상태
-    private bool isAttackLocked; //
+
+    // 공격 모션 중인지 확인하는 플래그
+    public bool IsAttacking { get; private set; }
 
     // 전투 컴포넌트 참조와 초기 공격 쿨타임을 설정
-    public void Init(UnitBase unit, UnitStats unitStats, Animator unitAnimator)
+    public void Init(UnitBase unit, UnitStats unitStats, Animator anim)
     {
         owner = unit;
         stats = unitStats;
-        animator = unitAnimator;
+        animator = anim;
         attackCooldown = 0f;
+        IsAttacking = false; // 풀링 재사용 시 굳음 방지
         SyncAttackSpeedParameter();
-        isAttackLocked = false;
     }
 
-    // 애니메이션 이벤트 메서드 (모션 종료)
-    public void OnAttackAnimationEnd()
+    // 공격 모션 시작 
+    public void OnAttackStart()
     {
-        isAttackLocked = false;
+        IsAttacking = true;
+    }
+
+    //  공격 모션 끝 
+    public void OnAttackEnd()
+    {
+        IsAttacking = false;
+    }
+
+    // 사망/풀 복귀 시 강제 해제용
+    public void ResetAttackState()
+    {
+        IsAttacking = false;
     }
 
     // 애니메이션 이벤트 메서드 (실제 공격 타이밍)
@@ -54,7 +68,7 @@ public class UnitCombat : MonoBehaviour
         damageable?.TakeDamage(stats.Attack, owner);
     }
 
-    // 상태와 무관하게 매 프레임 호출해 쿨타임 줄이기 
+    // 상태와 무관하게 매 프레임 호출해 쿨타임 줄이기
     public void TickCooldown(float deltaTime)
     {
         if (attackCooldown > 0f)
@@ -76,10 +90,10 @@ public class UnitCombat : MonoBehaviour
         animator.SetFloat(AttackSpeedHash, speed);
     }
 
-    // 공격 상태에서 타겟 검증, 회전, 쿨타임 확인 및 데미지 적용을 수행
+    // 공격 상태에서 타겟 검증, 회전, 쿨타임 확인 및 트리거 발사를 수행
     public void TickAttack()
     {
-        if (isAttackLocked)
+        if (IsAttacking)
             return;
 
         UnitMover mover = owner.GetComponent<UnitMover>();
@@ -117,7 +131,6 @@ public class UnitCombat : MonoBehaviour
         SyncAttackSpeedParameter();
         attackCooldown = GetAttackInterval();
         animator?.SetTrigger(AttackHash);
-        isAttackLocked = true; // 공격 상태
     }
 
     // 타겟을 잃거나 벗어나면 성 목표 이동 또는 대기 상태로 복귀

@@ -30,5 +30,5 @@ MonoBehaviour:
   detectRange: 10
   attackRange: 8
   Exp: 20
-  atk_rotateSpeed: 8
+  atk_rotateSpeed: 20
   move_rotateSpeed: 8
